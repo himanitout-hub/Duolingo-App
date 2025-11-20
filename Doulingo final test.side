@@ -1,0 +1,1639 @@
+{
+  "id": "eb4089c6-ddb9-4a2a-b793-d3ba23b04305",
+  "version": "2.0",
+  "name": "Doulingo",
+  "url": "https://www.duolingo.com/",
+  "tests": [{
+    "id": "026eece5-4160-4ffc-9c9f-1dc50d70edcc",
+    "name": "Get Started",
+    "commands": [{
+      "id": "6da7617c-22cb-447d-96b7-e92f7a18f145",
+      "comment": "",
+      "command": "open",
+      "target": "https://www.duolingo.com/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "7de6bd30-225a-42ab-bd0c-336752a981df",
+      "comment": "",
+      "command": "click",
+      "target": "css=.\\_2skPy > .\\_2NRlK",
+      "targets": [
+        ["css=.\\_2skPy > .\\_2NRlK", "css:finder"],
+        ["xpath=//div[@id='root']/div/header/div[2]/div[2]/div/a/span", "xpath:idRelative"],
+        ["xpath=//a/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "47b1e62c-4c5f-4c34-8033-9410f335e8ee",
+      "comment": "",
+      "command": "click",
+      "target": "css=.\\_1dr5q:nth-child(1) .D4mMa",
+      "targets": [
+        ["css=.\\_1dr5q:nth-child(1) .D4mMa", "css:finder"],
+        ["xpath=//div[@id='root']/div/div/div[2]/div/div/ul/button/div/h2", "xpath:idRelative"],
+        ["xpath=//h2", "xpath:position"],
+        ["xpath=//h2[contains(.,'Spanish')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "259363a5-5c5c-43cb-8408-23ad75dd94ee",
+      "comment": "",
+      "command": "click",
+      "target": "css=.\\_3gxMJ > .\\_9lHjd",
+      "targets": [
+        ["css=.\\_3gxMJ > .\\_9lHjd", "css:finder"],
+        ["xpath=//div[@id='root']/div/div/div[2]/div[3]/div/button/span", "xpath:idRelative"],
+        ["xpath=//button/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "51ec62a2-6a66-48ed-b0dd-454cf3a847c5",
+      "comment": "",
+      "command": "click",
+      "target": "css=*[data-test=\"funboarding-continue-button\"]",
+      "targets": [
+        ["css=*[data-test=\"funboarding-continue-button\"]", "css:data-attr"],
+        ["css=.\\_3gxMJ", "css:finder"],
+        ["xpath=//div[@id='root']/div/div/div[2]/div[3]/div/button", "xpath:idRelative"],
+        ["xpath=//div[3]/div/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "383fb4e8-e0ff-4d4f-8e82-949c633dd298",
+      "comment": "",
+      "command": "click",
+      "target": "css=*[data-test=\"funboarding-continue-button\"]",
+      "targets": [
+        ["css=*[data-test=\"funboarding-continue-button\"]", "css:data-attr"],
+        ["css=.\\_3gxMJ", "css:finder"],
+        ["xpath=//div[@id='root']/div/div/div[2]/div[3]/div/button", "xpath:idRelative"],
+        ["xpath=//div[3]/div/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "cf715528-d192-47cb-88b1-8912d3d58e41",
+      "comment": "",
+      "command": "click",
+      "target": "css=*[data-test=\"funboarding-continue-button\"]",
+      "targets": [
+        ["css=*[data-test=\"funboarding-continue-button\"]", "css:data-attr"],
+        ["css=.\\_3gxMJ", "css:finder"],
+        ["xpath=//div[@id='root']/div/div/div[2]/div[3]/div/button", "xpath:idRelative"],
+        ["xpath=//div[3]/div/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "34f6a966-7265-46d7-9f65-0519b56b7de4",
+      "comment": "",
+      "command": "click",
+      "target": "css=*[data-test=\"hdyhau-googleSearch\"]",
+      "targets": [
+        ["css=*[data-test=\"hdyhau-googleSearch\"]", "css:data-attr"],
+        ["css=.\\_8dMUn:nth-child(3) > .\\_1FwHd", "css:finder"],
+        ["xpath=//div[@id='root']/div/div/div[2]/div[2]/div[2]/ul/div[3]/div", "xpath:idRelative"],
+        ["xpath=//div[3]/div", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "15d3838f-9f44-40e9-b641-5a0205569f47",
+      "comment": "",
+      "command": "click",
+      "target": "css=*[data-test=\"funboarding-continue-button\"]",
+      "targets": [
+        ["css=*[data-test=\"funboarding-continue-button\"]", "css:data-attr"],
+        ["css=.\\_3gxMJ", "css:finder"],
+        ["xpath=//div[@id='root']/div/div/div[2]/div[3]/div/button", "xpath:idRelative"],
+        ["xpath=//div[3]/div/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "000bdd5e-d591-4e71-97f7-2bc256b63f05",
+      "comment": "",
+      "command": "click",
+      "target": "css=.\\_8dMUn:nth-child(4) .\\_3A4sF",
+      "targets": [
+        ["css=.\\_8dMUn:nth-child(4) .\\_3A4sF", "css:finder"],
+        ["xpath=//div[@id='root']/div/div/div[2]/div[2]/div[2]/ul/div[4]/div/span", "xpath:idRelative"],
+        ["xpath=//div[4]/div/span", "xpath:position"],
+        ["xpath=//span[contains(.,'Just for fun')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "c22a6220-96b8-48f5-9685-0ffc8b7e582e",
+      "comment": "",
+      "command": "click",
+      "target": "css=*[data-test=\"funboarding-continue-button\"]",
+      "targets": [
+        ["css=*[data-test=\"funboarding-continue-button\"]", "css:data-attr"],
+        ["css=.\\_3gxMJ", "css:finder"],
+        ["xpath=//div[@id='root']/div/div/div[2]/div[3]/div/button", "xpath:idRelative"],
+        ["xpath=//div[3]/div/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "785d152d-7fc8-415c-82b8-b6aaf5e2a7c4",
+      "comment": "",
+      "command": "click",
+      "target": "css=*[data-test=\"prior-proficiency-card\"]",
+      "targets": [
+        ["css=*[data-test=\"prior-proficiency-card\"]", "css:data-attr"],
+        ["css=.\\_8dMUn:nth-child(1) .\\_3A4sF", "css:finder"],
+        ["xpath=//div[@id='root']/div/div/div[2]/div[2]/div[2]/ul/div/div/span", "xpath:idRelative"],
+        ["xpath=//ul/div/div/span", "xpath:position"],
+        ["xpath=//span[contains(.,'I’m new to Spanish')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "b2c5177a-9570-46ec-9519-cc918f07e979",
+      "comment": "",
+      "command": "click",
+      "target": "css=*[data-test=\"funboarding-continue-button\"]",
+      "targets": [
+        ["css=*[data-test=\"funboarding-continue-button\"]", "css:data-attr"],
+        ["css=.\\_3gxMJ", "css:finder"],
+        ["xpath=//div[@id='root']/div/div/div[2]/div[3]/div/button", "xpath:idRelative"],
+        ["xpath=//div[3]/div/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "f557cfa9-ec62-43bf-ae7b-d0e2c15ecf6c",
+      "comment": "",
+      "command": "click",
+      "target": "css=*[data-test=\"funboarding-continue-button\"]",
+      "targets": [
+        ["css=*[data-test=\"funboarding-continue-button\"]", "css:data-attr"],
+        ["css=.\\_3gxMJ", "css:finder"],
+        ["xpath=//div[@id='root']/div/div/div[2]/div[3]/div/button", "xpath:idRelative"],
+        ["xpath=//div[3]/div/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "59978c8e-b9e3-4ee8-8281-33d82a4ecf7c",
+      "comment": "",
+      "command": "//click",
+      "target": "css=*[data-test=\"allow-button\"]",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "d4ab5d55-ad9c-4cd2-b966-e12e36dc80dd",
+      "comment": "",
+      "command": "//click",
+      "target": "css=*[data-test=\"start-basics\"]",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "7aaa96d3-73ef-410d-a819-831f930272e5",
+      "comment": "",
+      "command": "//click",
+      "target": "css=*[data-test=\"funboarding-continue-button\"]",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "29a5c985-12e4-4351-b8cf-1a44f66da52f",
+      "comment": "",
+      "command": "click",
+      "target": "css=*[data-test=\"daily-goal-20\"]",
+      "targets": [
+        ["css=*[data-test=\"daily-goal-20\"]", "css:data-attr"],
+        ["css=.\\_8dMUn:nth-child(2) .\\_3A4sF:nth-child(1)", "css:finder"],
+        ["xpath=//div[@id='root']/div/div/div[2]/div[2]/div[2]/ul/div[2]/div/span", "xpath:idRelative"],
+        ["xpath=//div[2]/div/span", "xpath:position"],
+        ["xpath=//span[contains(.,'10 min / day')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "137bd3c8-2f17-4cc5-b4cd-9199a18c72bb",
+      "comment": "",
+      "command": "click",
+      "target": "css=*[data-test=\"funboarding-continue-button\"]",
+      "targets": [
+        ["css=*[data-test=\"funboarding-continue-button\"]", "css:data-attr"],
+        ["css=.\\_3gxMJ", "css:finder"],
+        ["xpath=//div[@id='root']/div/div/div[2]/div[3]/div/button", "xpath:idRelative"],
+        ["xpath=//div[3]/div/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "58872d76-971d-482c-b7b8-7acf7f59d3fc",
+      "comment": "",
+      "command": "click",
+      "target": "css=*[data-test=\"start-basics\"]",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "d722f3e2-f74f-43d2-a26e-1766c5ad3b49",
+      "comment": "",
+      "command": "click",
+      "target": "css=*[data-test=\"funboarding-continue-button\"]",
+      "targets": [
+        ["css=*[data-test=\"funboarding-continue-button\"]", "css:data-attr"],
+        ["css=.\\_3gxMJ", "css:finder"],
+        ["xpath=//div[@id='root']/div/div/div[2]/div[3]/div/button", "xpath:idRelative"],
+        ["xpath=//div[3]/div/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "e6fbc733-fc73-4989-860b-19d3bcdf751c",
+      "comment": "",
+      "command": "click",
+      "target": "css=*[data-test=\"funboarding-continue-button\"]",
+      "targets": [
+        ["css=*[data-test=\"funboarding-continue-button\"]", "css:data-attr"],
+        ["css=.\\_3gxMJ", "css:finder"],
+        ["xpath=//div[@id='root']/div/div/div[2]/div[3]/div/button", "xpath:idRelative"],
+        ["xpath=//div[3]/div/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "6e777d72-af7d-444d-808e-f9fab123ffe0",
+      "comment": "",
+      "command": "click",
+      "target": "css=*[data-test=\"funboarding-continue-button\"]",
+      "targets": [
+        ["css=*[data-test=\"funboarding-continue-button\"]", "css:data-attr"],
+        ["css=.\\_3gxMJ", "css:finder"],
+        ["xpath=//div[@id='root']/div/div/div[2]/div[3]/div/button", "xpath:idRelative"],
+        ["xpath=//div[3]/div/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "7c4a37a8-8aee-4330-be8a-0ab4590d75f3",
+      "comment": "",
+      "command": "run",
+      "target": "First lesson",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "65b4ba39-03a0-4220-9dff-f5a1cfed13df",
+      "comment": "",
+      "command": "",
+      "target": "css=.\\_8dMUn:nth-child(3) .\\_1NM0v > span",
+      "targets": [],
+      "value": ""
+    }]
+  }, {
+    "id": "ff97796a-d164-40fd-8175-c264325e310f",
+    "name": "First lesson",
+    "commands": [{
+      "id": "569d13e3-f62a-49ad-9d21-ccdeefa478b1",
+      "comment": "",
+      "command": "click",
+      "target": "xpath=/html/body/div[3]/div[1]/div/div/div[2]/div/div/div/div/div[2]/div/div[3]/div[2]/span[1]/span",
+      "targets": [
+        ["css=.GqLk4", "css:finder"],
+        ["xpath=//div[@id='root']/div/div/div/div[2]/div/div/div/div/div[2]", "xpath:idRelative"],
+        ["xpath=//div[2]/div/div/div/div/div[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "e2ad79d7-1ccb-4016-87c8-35ab61b8884b",
+      "comment": "",
+      "command": "click",
+      "target": "css=.\\_1rcV8 > .\\_9lHjd",
+      "targets": [
+        ["css=.\\_1rcV8 > .\\_9lHjd", "css:finder"],
+        ["xpath=//div[@id='session/PlayerFooter']/div/div[2]/button/span", "xpath:idRelative"],
+        ["xpath=//div[2]/button/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "c34e9b94-bd43-440e-8b72-94eedc241268",
+      "comment": "",
+      "command": "//click",
+      "target": "css=*[data-test=\"start-basics\"]",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "9556dd1b-5d09-407c-b5c6-0d8c9865c151",
+      "comment": "",
+      "command": "//click",
+      "target": "css=.ncks7 > .\\_9lHjd",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "bf8eb00f-732b-4d6e-97ca-2a6d9727bfd8",
+      "comment": "",
+      "command": "//click",
+      "target": "css=.\\_8dMUn:nth-child(2) .fRsqg",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "ee84cf9e-acfb-46cf-8a2a-0a82afd36c75",
+      "comment": "",
+      "command": "//click",
+      "target": "css=.\\_1rcV8 > .\\_9lHjd",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "ca39311a-7f0f-4866-b111-61ac6563f479",
+      "comment": "",
+      "command": "click",
+      "target": "css=*[data-test=\"hearts-intro-continue-button\"]",
+      "targets": [
+        ["css=*[data-test=\"hearts-intro-continue-button\"]", "css:data-attr"],
+        ["css=.\\_1i82L", "css:finder"],
+        ["xpath=//div[@id='overlays']/div[6]/div/div/div/button", "xpath:idRelative"],
+        ["xpath=//div[6]/div/div/div/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "fd3061c8-291b-4f0d-bc2d-4b9737844e6e",
+      "comment": "",
+      "command": "click",
+      "target": "css=.\\_1rcV8 > .\\_9lHjd",
+      "targets": [
+        ["css=.\\_1rcV8 > .\\_9lHjd", "css:finder"],
+        ["xpath=//div[@id='session/PlayerFooter']/div/div[2]/button/span", "xpath:idRelative"],
+        ["xpath=//div[2]/button/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "8c074e18-c407-44c0-821c-f788c4b34dd0",
+      "comment": "",
+      "command": "click",
+      "target": "css=.\\_8dMUn:nth-child(2) .fRsqg",
+      "targets": [
+        ["css=.\\_8dMUn:nth-child(2) .fRsqg", "css:finder"],
+        ["xpath=//div[@id='root']/div/div/div/div[2]/div/div/div/div/div[2]/div/div[2]/div/div/div", "xpath:idRelative"],
+        ["xpath=//div[2]/div/div[2]/div/div/div", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "099ffbb5-bc49-4373-b4cc-d0799e976343",
+      "comment": "",
+      "command": "click",
+      "target": "css=.\\_1rcV8 > .\\_9lHjd",
+      "targets": [
+        ["css=.\\_1rcV8 > .\\_9lHjd", "css:finder"],
+        ["xpath=//div[@id='session/PlayerFooter']/div/div[2]/button/span", "xpath:idRelative"],
+        ["xpath=//div[2]/button/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "b4f10416-bdfe-41ad-9070-d65f76faa72a",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.\\_1rcV8 > .\\_9lHjd",
+      "targets": [
+        ["css=.\\_1rcV8 > .\\_9lHjd", "css:finder"],
+        ["xpath=//div[@id='session/PlayerFooter']/div/div[2]/button/span", "xpath:idRelative"],
+        ["xpath=//div[2]/button/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "de686355-b248-4713-a423-6072b00be0b6",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.\\_1rcV8 > .\\_9lHjd",
+      "targets": [
+        ["css=.\\_1rcV8 > .\\_9lHjd", "css:finder"],
+        ["xpath=//div[@id='session/PlayerFooter']/div/div[2]/button/span", "xpath:idRelative"],
+        ["xpath=//div[2]/button/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "1fa7d691-087b-4b73-85a0-61b520d5d042",
+      "comment": "",
+      "command": "click",
+      "target": "css=.\\_1rcV8 > .\\_9lHjd",
+      "targets": [
+        ["css=.\\_1rcV8 > .\\_9lHjd", "css:finder"],
+        ["xpath=//div[@id='session/PlayerFooter']/div/div[2]/button/span", "xpath:idRelative"],
+        ["xpath=//div[2]/button/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "7cc88376-5525-464a-bd15-5f83a9c5ed2d",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.\\_2wryV > .\\_9lHjd",
+      "targets": [
+        ["css=.\\_2wryV > .\\_9lHjd", "css:finder"],
+        ["xpath=//div[@id='session/PlayerFooter']/div/div/button/span", "xpath:idRelative"],
+        ["xpath=//div/button/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "0d502c04-a9c5-4649-a575-db4c2cff57d6",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.\\_2wryV > .\\_9lHjd",
+      "targets": [
+        ["css=.\\_2wryV > .\\_9lHjd", "css:finder"],
+        ["xpath=//div[@id='session/PlayerFooter']/div/div[2]/button/span", "xpath:idRelative"],
+        ["xpath=//div[2]/button/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "4cac33c6-8915-4c41-b06d-74440a6090c2",
+      "comment": "",
+      "command": "click",
+      "target": "css=.\\_1uV0Q:nth-child(5) .\\_231NG > span",
+      "targets": [
+        ["css=.\\_1uV0Q:nth-child(5) .\\_231NG > span", "css:finder"],
+        ["xpath=//div[@id='root']/div/div/div/div[2]/div/div/div/div/div[2]/div[2]/div/div/div[2]/div/div[5]/span/button/span[2]/span", "xpath:idRelative"],
+        ["xpath=//div[5]/span/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "73a67fa4-f3ee-4523-8867-47b63ef567c7",
+      "comment": "",
+      "command": "click",
+      "target": "css=*[data-test=\"boy-challenge-tap-token\"]",
+      "targets": [
+        ["css=*[data-test=\"boy-challenge-tap-token\"]", "css:data-attr"],
+        ["css=.\\_1uV0Q:nth-child(3) .\\_3fmUm", "css:finder"],
+        ["xpath=//div[@id='root']/div/div/div/div[2]/div/div/div/div/div[2]/div[2]/div/div/div[2]/div/div[3]/span/button", "xpath:idRelative"],
+        ["xpath=//div[3]/span/button", "xpath:position"],
+        ["xpath=//button[contains(.,'boy')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "4ce66388-ceec-43d8-909f-3cd3a18e6e19",
+      "comment": "",
+      "command": "click",
+      "target": "css=.\\_1rcV8 > .\\_9lHjd",
+      "targets": [
+        ["css=.\\_1rcV8 > .\\_9lHjd", "css:finder"],
+        ["xpath=//div[@id='session/PlayerFooter']/div/div[2]/button/span", "xpath:idRelative"],
+        ["xpath=//div[2]/button/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "0b36bd6b-da8c-4580-94cf-e385d23442a3",
+      "comment": "",
+      "command": "click",
+      "target": "css=*[data-test=\"player-next\"]",
+      "targets": [
+        ["css=*[data-test=\"player-next\"]", "css:data-attr"],
+        ["css=.\\_1rcV8", "css:finder"],
+        ["xpath=//div[@id='session/PlayerFooter']/div/div[2]/button", "xpath:idRelative"],
+        ["xpath=//div[2]/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "0faf7f3f-62d5-4f62-9e51-01781da95931",
+      "comment": "",
+      "command": "click",
+      "target": "css=*[data-test=\"funboarding-continue-button\"]",
+      "targets": [
+        ["css=*[data-test=\"funboarding-continue-button\"]", "css:data-attr"],
+        ["css=.\\_3gxMJ", "css:finder"],
+        ["xpath=//div[@id='root']/div/div/div[2]/div[3]/div/button", "xpath:idRelative"],
+        ["xpath=//div[3]/div/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "dfbefe24-0821-4d97-a385-9ff6fe43cf48",
+      "comment": "",
+      "command": "click",
+      "target": "css=.\\_8dMUn:nth-child(2) .fRsqg",
+      "targets": [
+        ["css=.\\_8dMUn:nth-child(2) .fRsqg", "css:finder"],
+        ["xpath=//div[@id='root']/div/div/div/div[2]/div/div/div/div/div[2]/div/div[2]/div/div/div", "xpath:idRelative"],
+        ["xpath=//div[2]/div/div[2]/div/div/div", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "c9402f09-62f8-432a-85dd-8f5afe2bb5da",
+      "comment": "",
+      "command": "click",
+      "target": "css=*[data-test=\"player-next\"]",
+      "targets": [
+        ["css=*[data-test=\"player-next\"]", "css:data-attr"],
+        ["css=.\\_1rcV8", "css:finder"],
+        ["xpath=//div[@id='session/PlayerFooter']/div/div[2]/button", "xpath:idRelative"],
+        ["xpath=//div[2]/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "b2eb0518-dcf9-4fce-8e7d-eb031330c196",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.\\_1rcV8 > .\\_9lHjd",
+      "targets": [
+        ["css=.\\_1rcV8 > .\\_9lHjd", "css:finder"],
+        ["xpath=//div[@id='session/PlayerFooter']/div/div[2]/button/span", "xpath:idRelative"],
+        ["xpath=//div[2]/button/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "00aa0c63-ea92-49ed-9530-22a43420d02f",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.\\_1rcV8 > .\\_9lHjd",
+      "targets": [
+        ["css=.\\_1rcV8 > .\\_9lHjd", "css:finder"],
+        ["xpath=//div[@id='session/PlayerFooter']/div/div[2]/button/span", "xpath:idRelative"],
+        ["xpath=//div[2]/button/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "7bad2212-f524-49b2-87ce-7b7429e17adf",
+      "comment": "",
+      "command": "click",
+      "target": "css=.\\_1rcV8 > .\\_9lHjd",
+      "targets": [
+        ["css=.\\_1rcV8 > .\\_9lHjd", "css:finder"],
+        ["xpath=//div[@id='session/PlayerFooter']/div/div[2]/button/span", "xpath:idRelative"],
+        ["xpath=//div[2]/button/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "887b71bd-27ff-43af-aeb6-8e968dc51e91",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=*[data-test=\"player-next\"]",
+      "targets": [
+        ["css=*[data-test=\"player-next\"]", "css:data-attr"],
+        ["css=.\\_2wryV", "css:finder"],
+        ["xpath=//div[@id='session/PlayerFooter']/div/div/button", "xpath:idRelative"],
+        ["xpath=//div[3]/div/div/div/div/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "3d6f7cb8-ca46-43d1-aff0-61395050df0d",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=*[data-test=\"player-next\"]",
+      "targets": [
+        ["css=*[data-test=\"player-next\"]", "css:data-attr"],
+        ["css=.\\_2wryV", "css:finder"],
+        ["xpath=//div[@id='session/PlayerFooter']/div/div/button", "xpath:idRelative"],
+        ["xpath=//div[3]/div/div/div/div/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "e6b01f9d-a47e-46a7-ae14-79b67baddf4c",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=*[data-test=\"player-next\"]",
+      "targets": [
+        ["css=*[data-test=\"player-next\"]", "css:data-attr"],
+        ["css=.\\_2wryV", "css:finder"],
+        ["xpath=//div[@id='session/PlayerFooter']/div/div/button", "xpath:idRelative"],
+        ["xpath=//div[3]/div/div/div/div/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "248a588a-1eec-4500-9e10-cb8bc2752236",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=*[data-test=\"player-next\"]",
+      "targets": [
+        ["css=*[data-test=\"player-next\"]", "css:data-attr"],
+        ["css=.\\_2wryV", "css:finder"],
+        ["xpath=//div[@id='session/PlayerFooter']/div/div[2]/button", "xpath:idRelative"],
+        ["xpath=//div[2]/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "513f2338-92ff-4d01-a601-52e37a8b951e",
+      "comment": "",
+      "command": "click",
+      "target": "css=.\\_1uV0Q:nth-child(4) .\\_231NG > span",
+      "targets": [
+        ["css=.\\_1uV0Q:nth-child(4) .\\_231NG > span", "css:finder"],
+        ["xpath=//div[@id='root']/div/div/div/div[2]/div/div/div/div/div[2]/div[2]/div/div/div[2]/div/div[4]/span/button/span[2]/span", "xpath:idRelative"],
+        ["xpath=//div[4]/span/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "a51891de-42a8-4b44-a0ac-efe94f50e4b9",
+      "comment": "",
+      "command": "click",
+      "target": "css=.\\_1uV0Q:nth-child(6) .\\_231NG > span",
+      "targets": [
+        ["css=.\\_1uV0Q:nth-child(6) .\\_231NG > span", "css:finder"],
+        ["xpath=//div[@id='root']/div/div/div/div[2]/div/div/div/div/div[2]/div[2]/div/div/div[2]/div/div[6]/span/button/span[2]/span", "xpath:idRelative"],
+        ["xpath=//div[6]/span/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "28e80cfd-6bb2-4a49-a5fc-163e9412d3c0",
+      "comment": "",
+      "command": "click",
+      "target": "css=*[data-test=\"player-next\"]",
+      "targets": [
+        ["css=*[data-test=\"player-next\"]", "css:data-attr"],
+        ["css=.\\_1rcV8", "css:finder"],
+        ["xpath=//div[@id='session/PlayerFooter']/div/div[2]/button", "xpath:idRelative"],
+        ["xpath=//div[2]/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "4cfc144e-294e-4878-96bd-10ff9ccb2de4",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.\\_1rcV8 > .\\_9lHjd",
+      "targets": [
+        ["css=.\\_1rcV8 > .\\_9lHjd", "css:finder"],
+        ["xpath=//div[@id='session/PlayerFooter']/div/div[2]/button/span", "xpath:idRelative"],
+        ["xpath=//div[2]/button/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "3a1dc297-f209-4ace-a1f0-1bb1357b7f29",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.\\_1rcV8 > .\\_9lHjd",
+      "targets": [
+        ["css=.\\_1rcV8 > .\\_9lHjd", "css:finder"],
+        ["xpath=//div[@id='session/PlayerFooter']/div/div[2]/button/span", "xpath:idRelative"],
+        ["xpath=//div[2]/button/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "229e1604-fd9c-41a7-bb00-8245743bc6b2",
+      "comment": "",
+      "command": "click",
+      "target": "css=.\\_1rcV8 > .\\_9lHjd",
+      "targets": [
+        ["css=.\\_1rcV8 > .\\_9lHjd", "css:finder"],
+        ["xpath=//div[@id='session/PlayerFooter']/div/div[2]/button/span", "xpath:idRelative"],
+        ["xpath=//div[2]/button/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "3d22552c-e963-4bc9-8b08-d7d9c4302b5d",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.\\_1rcV8 > .\\_9lHjd",
+      "targets": [
+        ["css=.\\_1rcV8 > .\\_9lHjd", "css:finder"],
+        ["xpath=//div[@id='session/PlayerFooter']/div/div/button/span", "xpath:idRelative"],
+        ["xpath=//div/button/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "12893fba-a255-40c3-997f-8e118656fdcc",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.\\_1rcV8 > .\\_9lHjd",
+      "targets": [
+        ["css=.\\_1rcV8 > .\\_9lHjd", "css:finder"],
+        ["xpath=//div[@id='session/PlayerFooter']/div/div/button/span", "xpath:idRelative"],
+        ["xpath=//button/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "5a0e9596-ee08-4a53-81d2-c8016b24bd4b",
+      "comment": "",
+      "command": "click",
+      "target": "css=*[data-test=\"player-next\"]",
+      "targets": [
+        ["css=*[data-test=\"player-next\"]", "css:data-attr"],
+        ["css=.\\_1rcV8", "css:finder"],
+        ["xpath=//div[@id='session/PlayerFooter']/div/div/button", "xpath:idRelative"],
+        ["xpath=//div[3]/div/div/div/div/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "14c9880a-4bf3-4c58-8db2-c9f487d9efff",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.\\_1rcV8 > .\\_9lHjd",
+      "targets": [
+        ["css=.\\_1rcV8 > .\\_9lHjd", "css:finder"],
+        ["xpath=//div[@id='session/PlayerFooter']/div/div/button/span", "xpath:idRelative"],
+        ["xpath=//button/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "cd024355-0aff-46f5-9498-d019df6adae0",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.\\_2wryV > .\\_9lHjd",
+      "targets": [
+        ["css=.\\_2wryV > .\\_9lHjd", "css:finder"],
+        ["xpath=//div[@id='session/PlayerFooter']/div/div/button/span", "xpath:idRelative"],
+        ["xpath=//button/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "f721925e-88ab-46dd-b2ff-76007c07ddfc",
+      "comment": "",
+      "command": "click",
+      "target": "css=.\\_8dMUn:nth-child(1) .fRsqg",
+      "targets": [
+        ["css=.\\_8dMUn:nth-child(1) .fRsqg", "css:finder"],
+        ["xpath=//div[@id='root']/div/div/div/div[2]/div/div/div/div/div[2]/div/div/div/div/div", "xpath:idRelative"],
+        ["xpath=//div[2]/div/div/div/div/div[2]/div/div/div/div/div", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "df1659b5-385a-4df1-a2b7-6e0630f4167f",
+      "comment": "",
+      "command": "click",
+      "target": "css=*[data-test=\"player-next\"]",
+      "targets": [
+        ["css=*[data-test=\"player-next\"]", "css:data-attr"],
+        ["css=.\\_1rcV8", "css:finder"],
+        ["xpath=//div[@id='session/PlayerFooter']/div/div[2]/button", "xpath:idRelative"],
+        ["xpath=//div[2]/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "6f3ea601-37da-4315-8a06-edf793108f5e",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.\\_1rcV8 > .\\_9lHjd",
+      "targets": [
+        ["css=.\\_1rcV8 > .\\_9lHjd", "css:finder"],
+        ["xpath=//div[@id='session/PlayerFooter']/div/div[2]/button/span", "xpath:idRelative"],
+        ["xpath=//div[2]/button/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "e2d6039b-1a7e-49a2-9c32-bf32a3be3cb6",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.\\_1rcV8 > .\\_9lHjd",
+      "targets": [
+        ["css=.\\_1rcV8 > .\\_9lHjd", "css:finder"],
+        ["xpath=//div[@id='session/PlayerFooter']/div/div[2]/button/span", "xpath:idRelative"],
+        ["xpath=//div[2]/button/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "b5ad9c41-5fcb-4f0f-b38f-d7091776f665",
+      "comment": "",
+      "command": "click",
+      "target": "css=.\\_1rcV8 > .\\_9lHjd",
+      "targets": [
+        ["css=.\\_1rcV8 > .\\_9lHjd", "css:finder"],
+        ["xpath=//div[@id='session/PlayerFooter']/div/div[2]/button/span", "xpath:idRelative"],
+        ["xpath=//div[2]/button/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "11f9befd-1fbc-45d5-9a3e-0ef94f37cf69",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=*[data-test=\"player-next\"]",
+      "targets": [
+        ["css=*[data-test=\"player-next\"]", "css:data-attr"],
+        ["css=.\\_2wryV", "css:finder"],
+        ["xpath=//div[@id='session/PlayerFooter']/div/div/button", "xpath:idRelative"],
+        ["xpath=//div[3]/div/div/div/div/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "2333e96e-b007-4fa4-bac1-67dec48638a7",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=*[data-test=\"player-next\"]",
+      "targets": [
+        ["css=*[data-test=\"player-next\"]", "css:data-attr"],
+        ["css=.\\_2wryV", "css:finder"],
+        ["xpath=//div[@id='session/PlayerFooter']/div/div/button", "xpath:idRelative"],
+        ["xpath=//div[3]/div/div/div/div/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "71ddfc2d-7e7a-47c6-8b0e-149204abce1c",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=*[data-test=\"player-next\"]",
+      "targets": [
+        ["css=*[data-test=\"player-next\"]", "css:data-attr"],
+        ["css=.\\_2wryV", "css:finder"],
+        ["xpath=//div[@id='session/PlayerFooter']/div/div[2]/button", "xpath:idRelative"],
+        ["xpath=//div[2]/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "b012d43a-5a82-4f82-98a8-4e7cf51ef4d5",
+      "comment": "",
+      "command": "click",
+      "target": "css=*[data-test=\"The-challenge-tap-token\"]",
+      "targets": [
+        ["css=*[data-test=\"The-challenge-tap-token\"]", "css:data-attr"],
+        ["css=.\\_1uV0Q:nth-child(5) .\\_3fmUm", "css:finder"],
+        ["xpath=//div[@id='root']/div/div/div/div[2]/div/div/div/div/div[2]/div[2]/div/div/div[2]/div/div[5]/span/button", "xpath:idRelative"],
+        ["xpath=//div[5]/span/button", "xpath:position"],
+        ["xpath=//button[contains(.,'The')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "aa07a154-bf13-4a58-9207-ac2e57858597",
+      "comment": "",
+      "command": "click",
+      "target": "css=*[data-test=\"girl-challenge-tap-token\"]",
+      "targets": [
+        ["css=*[data-test=\"girl-challenge-tap-token\"]", "css:data-attr"],
+        ["css=.\\_1uV0Q:nth-child(3) .\\_3fmUm", "css:finder"],
+        ["xpath=//div[@id='root']/div/div/div/div[2]/div/div/div/div/div[2]/div[2]/div/div/div[2]/div/div[3]/span/button", "xpath:idRelative"],
+        ["xpath=//div[3]/span/button", "xpath:position"],
+        ["xpath=//button[contains(.,'girl')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "7ffabf27-076b-472a-bc8c-e9dd51076f5b",
+      "comment": "",
+      "command": "click",
+      "target": "css=.\\_1rcV8 > .\\_9lHjd",
+      "targets": [
+        ["css=.\\_1rcV8 > .\\_9lHjd", "css:finder"],
+        ["xpath=//div[@id='session/PlayerFooter']/div/div[2]/button/span", "xpath:idRelative"],
+        ["xpath=//div[2]/button/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "c6119fa0-48ec-41db-91cb-e22a0f5c0772",
+      "comment": "",
+      "command": "click",
+      "target": "css=*[data-test=\"player-next\"]",
+      "targets": [
+        ["css=*[data-test=\"player-next\"]", "css:data-attr"],
+        ["css=.\\_1rcV8", "css:finder"],
+        ["xpath=//div[@id='session/PlayerFooter']/div/div[2]/button", "xpath:idRelative"],
+        ["xpath=//div[2]/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "b370845e-1aaa-4f4a-b0c9-45a7e4729d9b",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=*[data-test=\"player-next\"]",
+      "targets": [
+        ["css=*[data-test=\"player-next\"]", "css:data-attr"],
+        ["css=.\\_1rcV8", "css:finder"],
+        ["xpath=//div[@id='session/PlayerFooter']/div/div/button", "xpath:idRelative"],
+        ["xpath=//div[3]/div/div/div/div/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "88a88bf1-32cd-4d2e-9bc4-9726c7865d3d",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=*[data-test=\"player-next\"]",
+      "targets": [
+        ["css=*[data-test=\"player-next\"]", "css:data-attr"],
+        ["css=.\\_1rcV8", "css:finder"],
+        ["xpath=//div[@id='session/PlayerFooter']/div/div/button", "xpath:idRelative"],
+        ["xpath=//div[3]/div/div/div/div/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "a0d8a2d3-9ab7-4402-9bb4-d5611de1390b",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=*[data-test=\"player-next\"]",
+      "targets": [
+        ["css=*[data-test=\"player-next\"]", "css:data-attr"],
+        ["css=.\\_2wryV", "css:finder"],
+        ["xpath=//div[@id='session/PlayerFooter']/div/div[3]/button", "xpath:idRelative"],
+        ["xpath=//div[3]/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "f3639e76-1ac6-40ec-9805-da96c5d74b99",
+      "comment": "",
+      "command": "click",
+      "target": "css=.yJbco svg",
+      "targets": [
+        ["css=.yJbco svg", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "510934d6-9340-416a-b5a7-f182663c4993",
+      "comment": "",
+      "command": "click",
+      "target": "css=.yJbco",
+      "targets": [
+        ["css=.yJbco", "css:finder"],
+        ["xpath=//div[@id='root']/div/div/div/div[2]/div/div/div/div/div[2]/div/div/span/button", "xpath:idRelative"],
+        ["xpath=//span/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "77202859-185c-44b8-898a-2f631c541d48",
+      "comment": "",
+      "command": "click",
+      "target": "css=*[data-test=\"El-challenge-tap-token\"]",
+      "targets": [
+        ["css=*[data-test=\"El-challenge-tap-token\"]", "css:data-attr"],
+        ["css=.\\_1uV0Q:nth-child(3) .\\_3fmUm", "css:finder"],
+        ["xpath=//div[@id='root']/div/div/div/div[2]/div/div/div/div/div[2]/div[2]/div/div[2]/div/div[3]/span/button", "xpath:idRelative"],
+        ["xpath=//div[3]/span/button", "xpath:position"],
+        ["xpath=//button[contains(.,'El')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "7c4e7698-4b64-46fb-9f4f-96c3150ac3fb",
+      "comment": "",
+      "command": "click",
+      "target": "css=.eSgkc > .\\_1uV0Q:nth-child(1) .\\_231NG > span",
+      "targets": [
+        ["css=.eSgkc > .\\_1uV0Q:nth-child(1) .\\_231NG > span", "css:finder"],
+        ["xpath=//div[@id='root']/div/div/div/div[2]/div/div/div/div/div[2]/div[2]/div/div[2]/div/div/span/button/span[2]/span", "xpath:idRelative"],
+        ["xpath=//div[2]/div/div/span/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "5cb92e4f-12ee-484c-987a-02ef44e2c14e",
+      "comment": "",
+      "command": "click",
+      "target": "css=.\\_1uV0Q:nth-child(8) .\\_231NG > span",
+      "targets": [
+        ["css=.\\_1uV0Q:nth-child(8) .\\_231NG > span", "css:finder"],
+        ["xpath=//div[@id='root']/div/div/div/div[2]/div/div/div/div/div[2]/div[2]/div/div[2]/div/div[8]/span/button/span[2]/span", "xpath:idRelative"],
+        ["xpath=//div[8]/span/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "4eae1256-225f-46ae-b4cd-a46be4e3e609",
+      "comment": "",
+      "command": "click",
+      "target": "css=.\\_1uV0Q:nth-child(4) .\\_231NG > span",
+      "targets": [
+        ["css=.\\_1uV0Q:nth-child(4) .\\_231NG > span", "css:finder"],
+        ["xpath=//div[@id='root']/div/div/div/div[2]/div/div/div/div/div[2]/div[2]/div/div[2]/div/div[4]/span/button/span[2]/span", "xpath:idRelative"],
+        ["xpath=//div[4]/span/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "66c2546a-f186-46f8-86e0-cae70f0ec603",
+      "comment": "",
+      "command": "click",
+      "target": "css=*[data-test=\"player-next\"]",
+      "targets": [
+        ["css=*[data-test=\"player-next\"]", "css:data-attr"],
+        ["css=.\\_1rcV8", "css:finder"],
+        ["xpath=//div[@id='session/PlayerFooter']/div/div[3]/button", "xpath:idRelative"],
+        ["xpath=//div[3]/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "c201a51d-5aed-4462-b54f-6eee67ae5097",
+      "comment": "",
+      "command": "click",
+      "target": "css=*[data-test=\"player-next\"]",
+      "targets": [
+        ["css=*[data-test=\"player-next\"]", "css:data-attr"],
+        ["css=.\\_1rcV8", "css:finder"],
+        ["xpath=//div[@id='session/PlayerFooter']/div/div[2]/button", "xpath:idRelative"],
+        ["xpath=//div[2]/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "f8717c17-cb44-456d-9f67-f080afbc502b",
+      "comment": "",
+      "command": "click",
+      "target": "css=.\\_1uV0Q:nth-child(4) .\\_231NG > span",
+      "targets": [
+        ["css=.\\_1uV0Q:nth-child(4) .\\_231NG > span", "css:finder"],
+        ["xpath=//div[@id='root']/div/div/div/div[2]/div/div/div/div/div[2]/div[2]/div/div/div[2]/div/div[4]/span/button/span[2]/span", "xpath:idRelative"],
+        ["xpath=//div[4]/span/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "2ce5bc97-69fe-427f-a927-d095ffc2ce04",
+      "comment": "",
+      "command": "click",
+      "target": "css=.\\_1uV0Q:nth-child(5) .\\_231NG > span",
+      "targets": [
+        ["css=.\\_1uV0Q:nth-child(5) .\\_231NG > span", "css:finder"],
+        ["xpath=//div[@id='root']/div/div/div/div[2]/div/div/div/div/div[2]/div[2]/div/div/div[2]/div/div[5]/span/button/span[2]/span", "xpath:idRelative"],
+        ["xpath=//div[5]/span/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "dbe0c50d-6281-4cb9-b6b7-a0fc517a44cc",
+      "comment": "",
+      "command": "click",
+      "target": "css=*[data-test=\"player-next\"]",
+      "targets": [
+        ["css=*[data-test=\"player-next\"]", "css:data-attr"],
+        ["css=.\\_1rcV8", "css:finder"],
+        ["xpath=//div[@id='session/PlayerFooter']/div/div[2]/button", "xpath:idRelative"],
+        ["xpath=//div[2]/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "82930bda-aacb-417c-9766-e9662a6084ad",
+      "comment": "",
+      "command": "click",
+      "target": "css=*[data-test=\"player-next\"]",
+      "targets": [
+        ["css=*[data-test=\"player-next\"]", "css:data-attr"],
+        ["css=.\\_1rcV8", "css:finder"],
+        ["xpath=//div[@id='session/PlayerFooter']/div/div[2]/button", "xpath:idRelative"],
+        ["xpath=//div[2]/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "148ce57a-5e08-4f2d-8d77-d43ee2c4a794",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.MYehf",
+      "targets": [
+        ["css=.MYehf", "css:finder"],
+        ["xpath=//div[@id='session/PlayerFooter']/div/div", "xpath:idRelative"],
+        ["xpath=//div[3]/div/div/div/div", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "d3924ec7-ce50-4e61-8510-1600462910b0",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.MYehf",
+      "targets": [
+        ["css=.MYehf", "css:finder"],
+        ["xpath=//div[@id='session/PlayerFooter']/div/div[2]", "xpath:idRelative"],
+        ["xpath=//div[3]/div/div/div/div[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "1eaf8d42-5b85-4eaa-98de-3b2de2866bac",
+      "comment": "",
+      "command": "click",
+      "target": "css=*[data-test=\"A-challenge-tap-token\"]",
+      "targets": [
+        ["css=*[data-test=\"A-challenge-tap-token\"]", "css:data-attr"],
+        ["css=.\\_1uV0Q:nth-child(3) .\\_3fmUm", "css:finder"],
+        ["xpath=//div[@id='root']/div/div/div/div[2]/div/div/div/div/div[2]/div[2]/div/div/div[2]/div/div[3]/span/button", "xpath:idRelative"],
+        ["xpath=//div[3]/span/button", "xpath:position"],
+        ["xpath=//button[contains(.,'A')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "fbb81011-9b11-4dfb-9e6a-2ff73387fcb3",
+      "comment": "",
+      "command": "click",
+      "target": "css=.\\_1uV0Q:nth-child(6) .\\_231NG > span",
+      "targets": [
+        ["css=.\\_1uV0Q:nth-child(6) .\\_231NG > span", "css:finder"],
+        ["xpath=//div[@id='root']/div/div/div/div[2]/div/div/div/div/div[2]/div[2]/div/div/div[2]/div/div[6]/span/button/span[2]/span", "xpath:idRelative"],
+        ["xpath=//div[6]/span/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "66edabc1-6936-4c02-86b4-2bb3f35c11ba",
+      "comment": "",
+      "command": "click",
+      "target": "css=*[data-test=\"player-next\"]",
+      "targets": [
+        ["css=*[data-test=\"player-next\"]", "css:data-attr"],
+        ["css=.\\_1rcV8", "css:finder"],
+        ["xpath=//div[@id='session/PlayerFooter']/div/div[2]/button", "xpath:idRelative"],
+        ["xpath=//div[2]/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "b0453641-6a3f-428a-a243-f65a04ee9af6",
+      "comment": "",
+      "command": "click",
+      "target": "css=*[data-test=\"player-next\"]",
+      "targets": [
+        ["css=*[data-test=\"player-next\"]", "css:data-attr"],
+        ["css=.\\_1rcV8", "css:finder"],
+        ["xpath=//div[@id='session/PlayerFooter']/div/div[2]/button", "xpath:idRelative"],
+        ["xpath=//div[2]/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "e4cd0906-4718-44b5-be12-9061d9bd0f10",
+      "comment": "",
+      "command": "click",
+      "target": "css=*[data-test=\"player-next\"]",
+      "targets": [
+        ["css=*[data-test=\"player-next\"]", "css:data-attr"],
+        ["css=.\\_1rcV8", "css:finder"],
+        ["xpath=//div[@id='session/PlayerFooter']/div/div/button", "xpath:idRelative"],
+        ["xpath=//div[3]/div/div/div/div/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "48324436-4109-408a-8501-34462c62ea0b",
+      "comment": "",
+      "command": "click",
+      "target": "css=.\\_1uV0Q:nth-child(2) .\\_231NG > span",
+      "targets": [
+        ["css=.\\_1uV0Q:nth-child(2) .\\_231NG > span", "css:finder"],
+        ["xpath=//div[@id='root']/div/div/div/div[2]/div/div/div/div/div[2]/div[2]/div/div[2]/span/button/span[2]/span", "xpath:idRelative"],
+        ["xpath=//div[2]/span/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "899861ff-9fd5-453d-976a-f8aa9d20d441",
+      "comment": "",
+      "command": "click",
+      "target": "css=*[data-test=\"player-next\"]",
+      "targets": [
+        ["css=*[data-test=\"player-next\"]", "css:data-attr"],
+        ["css=.\\_1rcV8", "css:finder"],
+        ["xpath=//div[@id='session/PlayerFooter']/div/div[2]/button", "xpath:idRelative"],
+        ["xpath=//div[2]/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "0df28652-899f-4688-a9e0-d7860ee9e568",
+      "comment": "",
+      "command": "click",
+      "target": "css=*[data-test=\"player-next\"]",
+      "targets": [
+        ["css=*[data-test=\"player-next\"]", "css:data-attr"],
+        ["css=.\\_1rcV8", "css:finder"],
+        ["xpath=//div[@id='session/PlayerFooter']/div/div[2]/button", "xpath:idRelative"],
+        ["xpath=//div[2]/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "0022d0f0-6f01-4b06-9b76-611fda5f0e6d",
+      "comment": "",
+      "command": "click",
+      "target": "css=*[data-test=\"A-challenge-tap-token\"]",
+      "targets": [
+        ["css=*[data-test=\"A-challenge-tap-token\"]", "css:data-attr"],
+        ["css=.\\_1uV0Q:nth-child(3) .\\_3fmUm", "css:finder"],
+        ["xpath=//div[@id='root']/div/div/div/div[2]/div/div/div/div/div[2]/div[2]/div/div/div[2]/div/div[3]/span/button", "xpath:idRelative"],
+        ["xpath=//div[3]/span/button", "xpath:position"],
+        ["xpath=//button[contains(.,'A')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "96731805-6486-4024-b6de-ec0619067dc7",
+      "comment": "",
+      "command": "click",
+      "target": "css=.\\_1uV0Q:nth-child(6) .\\_231NG > span",
+      "targets": [
+        ["css=.\\_1uV0Q:nth-child(6) .\\_231NG > span", "css:finder"],
+        ["xpath=//div[@id='root']/div/div/div/div[2]/div/div/div/div/div[2]/div[2]/div/div/div[2]/div/div[6]/span/button/span[2]/span", "xpath:idRelative"],
+        ["xpath=//div[6]/span/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "5dd48633-926c-417a-b97d-18da8f7b89dc",
+      "comment": "",
+      "command": "click",
+      "target": "css=*[data-test=\"player-next\"]",
+      "targets": [
+        ["css=*[data-test=\"player-next\"]", "css:data-attr"],
+        ["css=.\\_1rcV8", "css:finder"],
+        ["xpath=//div[@id='session/PlayerFooter']/div/div[2]/button", "xpath:idRelative"],
+        ["xpath=//div[2]/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "60461bba-bdda-4ff0-8110-e49144e2ffeb",
+      "comment": "",
+      "command": "click",
+      "target": "css=*[data-test=\"player-next\"]",
+      "targets": [
+        ["css=*[data-test=\"player-next\"]", "css:data-attr"],
+        ["css=.\\_1rcV8", "css:finder"],
+        ["xpath=//div[@id='session/PlayerFooter']/div/div[2]/button", "xpath:idRelative"],
+        ["xpath=//div[2]/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "57e35d59-d973-47ac-88c3-562cb5741268",
+      "comment": "",
+      "command": "click",
+      "target": "css=*[data-test=\"player-next\"]",
+      "targets": [
+        ["css=*[data-test=\"player-next\"]", "css:data-attr"],
+        ["css=.\\_1rcV8", "css:finder"],
+        ["xpath=//div[@id='session/PlayerFooter']/div/div/button", "xpath:idRelative"],
+        ["xpath=//div[3]/div/div/div/div/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "137b5a07-572c-4e3f-a094-f25abf83575a",
+      "comment": "",
+      "command": "click",
+      "target": "css=*[data-test=\"challenge-tap-token-text\"]",
+      "targets": [
+        ["css=*[data-test=\"challenge-tap-token-text\"]", "css:data-attr"],
+        ["css=.\\_3BqMq:nth-child(1) .\\_231NG > span", "css:finder"],
+        ["xpath=//div[@id='root']/div/div/div/div[2]/div/div/div/div/div[2]/div[2]/div/div/div[2]/div/div/span/button/span[2]/span", "xpath:idRelative"],
+        ["xpath=//span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "4feba70c-f36b-4d55-8404-618290f52924",
+      "comment": "",
+      "command": "click",
+      "target": "css=.\\_3BqMq:nth-child(7) .\\_231NG > span",
+      "targets": [
+        ["css=.\\_3BqMq:nth-child(7) .\\_231NG > span", "css:finder"],
+        ["xpath=//div[@id='root']/div/div/div/div[2]/div/div/div/div/div[2]/div[2]/div/div/div[2]/div/div[7]/span/button/span[2]/span", "xpath:idRelative"],
+        ["xpath=//div[7]/span/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "b9cd66ef-56be-420a-9bb7-e1e01f2502fd",
+      "comment": "",
+      "command": "click",
+      "target": "css=.\\_3BqMq:nth-child(4) .\\_231NG > span",
+      "targets": [
+        ["css=.\\_3BqMq:nth-child(4) .\\_231NG > span", "css:finder"],
+        ["xpath=//div[@id='root']/div/div/div/div[2]/div/div/div/div/div[2]/div[2]/div/div/div[2]/div/div[4]/span/button/span[2]/span", "xpath:idRelative"],
+        ["xpath=//div[4]/span/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "161df8a2-1927-4b5f-b204-e4c1bf9f8a5f",
+      "comment": "",
+      "command": "click",
+      "target": "css=.\\_3BqMq:nth-child(5) .\\_231NG > span",
+      "targets": [
+        ["css=.\\_3BqMq:nth-child(5) .\\_231NG > span", "css:finder"],
+        ["xpath=//div[@id='root']/div/div/div/div[2]/div/div/div/div/div[2]/div[2]/div/div/div[2]/div/div[5]/span/button/span[2]/span", "xpath:idRelative"],
+        ["xpath=//div[5]/span/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "67f7b736-2eb5-4757-a7c6-f75256216b63",
+      "comment": "",
+      "command": "click",
+      "target": "css=*[data-test=\"player-next\"]",
+      "targets": [
+        ["css=*[data-test=\"player-next\"]", "css:data-attr"],
+        ["css=.\\_1rcV8", "css:finder"],
+        ["xpath=//div[@id='session/PlayerFooter']/div/div[3]/button", "xpath:idRelative"],
+        ["xpath=//div[3]/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "d7f803de-353c-43c5-be85-f4405eba0390",
+      "comment": "",
+      "command": "click",
+      "target": "css=*[data-test=\"player-next\"]",
+      "targets": [
+        ["css=*[data-test=\"player-next\"]", "css:data-attr"],
+        ["css=.\\_1rcV8", "css:finder"],
+        ["xpath=//div[@id='session/PlayerFooter']/div/div[2]/button", "xpath:idRelative"],
+        ["xpath=//div[2]/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "52f2424a-5121-4464-8e2b-f5d26289984e",
+      "comment": "",
+      "command": "click",
+      "target": "css=.\\_3BqMq:nth-child(2) .\\_231NG > span",
+      "targets": [
+        ["css=.\\_3BqMq:nth-child(2) .\\_231NG > span", "css:finder"],
+        ["xpath=//div[@id='root']/div/div/div/div[2]/div/div/div/div/div[2]/div[2]/div/div/div[2]/div/div[2]/span/button/span[2]/span", "xpath:idRelative"],
+        ["xpath=//div[2]/span/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "4fa24c92-ad8e-4cbe-bf2b-c2eb830b958d",
+      "comment": "",
+      "command": "click",
+      "target": "css=.\\_3BqMq:nth-child(3) .\\_231NG > span",
+      "targets": [
+        ["css=.\\_3BqMq:nth-child(3) .\\_231NG > span", "css:finder"],
+        ["xpath=//div[@id='root']/div/div/div/div[2]/div/div/div/div/div[2]/div[2]/div/div/div[2]/div/div[3]/span/button/span[2]/span", "xpath:idRelative"],
+        ["xpath=//div[3]/span/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "019eb8f2-5750-40e9-9b89-8f8eeb6c08a9",
+      "comment": "",
+      "command": "click",
+      "target": "css=.\\_3BqMq:nth-child(6) .\\_231NG > span",
+      "targets": [
+        ["css=.\\_3BqMq:nth-child(6) .\\_231NG > span", "css:finder"],
+        ["xpath=//div[@id='root']/div/div/div/div[2]/div/div/div/div/div[2]/div[2]/div/div/div[2]/div/div[6]/span/button/span[2]/span", "xpath:idRelative"],
+        ["xpath=//div[6]/span/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "849fb507-dc48-4ba2-8528-7542b30d20fe",
+      "comment": "",
+      "command": "click",
+      "target": "css=*[data-test=\"hombre-challenge-tap-token\"]",
+      "targets": [
+        ["css=*[data-test=\"hombre-challenge-tap-token\"]", "css:data-attr"],
+        ["css=.\\_3BqMq:nth-child(4) .\\_3fmUm", "css:finder"],
+        ["xpath=//div[@id='root']/div/div/div/div[2]/div/div/div/div/div[2]/div[2]/div/div/div[2]/div/div[4]/span/button", "xpath:idRelative"],
+        ["xpath=//div[4]/span/button", "xpath:position"],
+        ["xpath=//button[contains(.,'hombre')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "3d30028e-fe38-44e0-bb46-f4438f51db46",
+      "comment": "",
+      "command": "click",
+      "target": "css=*[data-test=\"player-next\"]",
+      "targets": [
+        ["css=*[data-test=\"player-next\"]", "css:data-attr"],
+        ["css=.\\_1rcV8", "css:finder"],
+        ["xpath=//div[@id='session/PlayerFooter']/div/div[3]/button", "xpath:idRelative"],
+        ["xpath=//div[3]/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "ae880763-ebd7-4c25-a8d2-369ee9d82943",
+      "comment": "",
+      "command": "click",
+      "target": "css=*[data-test=\"player-next\"]",
+      "targets": [
+        ["css=*[data-test=\"player-next\"]", "css:data-attr"],
+        ["css=.\\_1rcV8", "css:finder"],
+        ["xpath=//div[@id='session/PlayerFooter']/div/div[2]/button", "xpath:idRelative"],
+        ["xpath=//div[2]/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "b38825a2-ad73-43d1-86d6-ab51d5d3d6a7",
+      "comment": "",
+      "command": "click",
+      "target": "css=.\\_3BqMq:nth-child(7) .\\_231NG > span",
+      "targets": [
+        ["css=.\\_3BqMq:nth-child(7) .\\_231NG > span", "css:finder"],
+        ["xpath=//div[@id='root']/div/div/div/div[2]/div/div/div/div/div[2]/div[2]/div/div/div[2]/div/div[7]/span/button/span[2]/span", "xpath:idRelative"],
+        ["xpath=//div[7]/span/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "3abca875-e3eb-4157-8189-c0bf70a82f68",
+      "comment": "",
+      "command": "click",
+      "target": "css=.\\_3BqMq:nth-child(8) .\\_231NG > span",
+      "targets": [
+        ["css=.\\_3BqMq:nth-child(8) .\\_231NG > span", "css:finder"],
+        ["xpath=//div[@id='root']/div/div/div/div[2]/div/div/div/div/div[2]/div[2]/div/div/div[2]/div/div[8]/span/button/span[2]/span", "xpath:idRelative"],
+        ["xpath=//div[8]/span/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "9ccb3e2a-9e56-4a1b-b0a4-dad6187fc99c",
+      "comment": "",
+      "command": "click",
+      "target": "css=.\\_3BqMq:nth-child(6) .\\_231NG > span",
+      "targets": [
+        ["css=.\\_3BqMq:nth-child(6) .\\_231NG > span", "css:finder"],
+        ["xpath=//div[@id='root']/div/div/div/div[2]/div/div/div/div/div[2]/div[2]/div/div/div[2]/div/div[6]/span/button/span[2]/span", "xpath:idRelative"],
+        ["xpath=//div[6]/span/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "d6dbffd6-4f58-4e2b-acde-6c86e45575c1",
+      "comment": "",
+      "command": "click",
+      "target": "css=.\\_3BqMq:nth-child(4) .\\_231NG > span",
+      "targets": [
+        ["css=.\\_3BqMq:nth-child(4) .\\_231NG > span", "css:finder"],
+        ["xpath=//div[@id='root']/div/div/div/div[2]/div/div/div/div/div[2]/div[2]/div/div/div[2]/div/div[4]/span/button/span[2]/span", "xpath:idRelative"],
+        ["xpath=//div[4]/span/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "bfc4559e-080f-4f84-a131-409910564ce5",
+      "comment": "",
+      "command": "click",
+      "target": "css=*[data-test=\"player-next\"]",
+      "targets": [
+        ["css=*[data-test=\"player-next\"]", "css:data-attr"],
+        ["css=.\\_1rcV8", "css:finder"],
+        ["xpath=//div[@id='session/PlayerFooter']/div/div[3]/button", "xpath:idRelative"],
+        ["xpath=//div[3]/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "72dc19f9-01ac-403c-b1ef-e79846cfe6e9",
+      "comment": "",
+      "command": "click",
+      "target": "css=*[data-test=\"player-next\"]",
+      "targets": [
+        ["css=*[data-test=\"player-next\"]", "css:data-attr"],
+        ["css=.\\_1rcV8", "css:finder"],
+        ["xpath=//div[@id='session/PlayerFooter']/div/div[2]/button", "xpath:idRelative"],
+        ["xpath=//div[2]/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "67c41813-40a7-4526-b09b-8832e49151a5",
+      "comment": "",
+      "command": "click",
+      "target": "css=*[data-test=\"player-next\"]",
+      "targets": [
+        ["css=*[data-test=\"player-next\"]", "css:data-attr"],
+        ["css=.\\_1rcV8", "css:finder"],
+        ["xpath=//div[@id='session/PlayerFooter']/div/div/button", "xpath:idRelative"],
+        ["xpath=//div[3]/div/div/div/div/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "0b1fd9bf-a491-4349-99f5-88f489a1ec1f",
+      "comment": "",
+      "command": "click",
+      "target": "css=*[data-test=\"player-next\"]",
+      "targets": [
+        ["css=*[data-test=\"player-next\"]", "css:data-attr"],
+        ["css=.\\_1rcV8", "css:finder"],
+        ["xpath=//div[@id='session/PlayerFooter']/div/div/button", "xpath:idRelative"],
+        ["xpath=//div[3]/div/div/div/div/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "add16096-8800-43f0-b1a0-157c01938812",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=*[data-test=\"player-next\"]",
+      "targets": [
+        ["css=*[data-test=\"player-next\"]", "css:data-attr"],
+        ["css=.\\_1rcV8", "css:finder"],
+        ["xpath=//div[@id='session/PlayerFooter']/div/div[2]/button", "xpath:idRelative"],
+        ["xpath=//div[2]/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "30dd6dc4-50e0-439f-a20f-657fb693a2a8",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=*[data-test=\"player-next\"]",
+      "targets": [
+        ["css=*[data-test=\"player-next\"]", "css:data-attr"],
+        ["css=.\\_1rcV8", "css:finder"],
+        ["xpath=//div[@id='session/PlayerFooter']/div/div[2]/button", "xpath:idRelative"],
+        ["xpath=//div[2]/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "b4bb6342-a5fb-4618-9b04-f46f0b8b780d",
+      "comment": "",
+      "command": "click",
+      "target": "css=*[data-test=\"player-next\"]",
+      "targets": [
+        ["css=*[data-test=\"player-next\"]", "css:data-attr"],
+        ["css=.\\_1rcV8", "css:finder"],
+        ["xpath=//div[@id='session/PlayerFooter']/div/div[2]/button", "xpath:idRelative"],
+        ["xpath=//div[2]/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "be47ab91-fa0c-4400-b7c0-4e3a5e6be0b0",
+      "comment": "",
+      "command": "click",
+      "target": "css=.\\_1rcV8",
+      "targets": [
+        ["css=.\\_1rcV8", "css:finder"],
+        ["xpath=//div[@id='overlays']/div[5]/div[2]/div[2]/div/button", "xpath:idRelative"],
+        ["xpath=//button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "4d1e111d-f769-4c48-a0c1-553fa6d2409c",
+      "comment": "",
+      "command": "click",
+      "target": "css=.\\_1rcV8",
+      "targets": [
+        ["css=.\\_1rcV8", "css:finder"],
+        ["xpath=//div[@id='overlays']/div[5]/div/div[2]/div/button", "xpath:idRelative"],
+        ["xpath=//button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "b1097b1c-e8f6-49d0-9ffd-dc2d55ddf7c4",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=*[data-test=\"player-next\"]",
+      "targets": [
+        ["css=*[data-test=\"player-next\"]", "css:data-attr"],
+        ["css=.\\_1rcV8", "css:finder"],
+        ["xpath=//div[@id='session/PlayerFooter']/div/div[2]/button", "xpath:idRelative"],
+        ["xpath=//div[2]/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "bd354e1c-9597-495a-a83c-826f52a78712",
+      "comment": "",
+      "command": "click",
+      "target": "css=*[data-test=\"player-next\"]",
+      "targets": [
+        ["css=*[data-test=\"player-next\"]", "css:data-attr"],
+        ["css=.\\_1rcV8", "css:finder"],
+        ["xpath=//div[@id='session/PlayerFooter']/div/div[2]/button", "xpath:idRelative"],
+        ["xpath=//div[2]/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "271a158f-e99b-4a95-8f57-d9b2c9720df7",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=*[data-test=\"player-next\"]",
+      "targets": [
+        ["css=*[data-test=\"player-next\"]", "css:data-attr"],
+        ["css=.\\_2wryV", "css:finder"],
+        ["xpath=//div[@id='session/PlayerFooter']/div/div/button", "xpath:idRelative"],
+        ["xpath=//button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "53629273-3d04-4335-85e4-d76554cf0002",
+      "comment": "",
+      "command": "click",
+      "target": "css=.\\_8dMUn:nth-child(1)",
+      "targets": [
+        ["css=.\\_8dMUn:nth-child(1)", "css:finder"],
+        ["xpath=//div[@id='root']/div/div/div/div/div/div/div/div/div/div/div[2]/div", "xpath:idRelative"],
+        ["xpath=//body/div/div/div/div/div/div/div/div/div/div/div/div[2]/div", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "b2c6b5e0-3718-4203-9928-18305b495e83",
+      "comment": "",
+      "command": "click",
+      "target": "css=.\\_8dMUn:nth-child(2)",
+      "targets": [
+        ["css=.\\_8dMUn:nth-child(2)", "css:finder"],
+        ["xpath=//div[@id='root']/div/div/div/div/div/div/div/div/div/div/div[2]/div[2]", "xpath:idRelative"],
+        ["xpath=//div[2]/div[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "efc42513-402a-4beb-af03-b9803d2ab269",
+      "comment": "",
+      "command": "click",
+      "target": "css=.\\_8dMUn:nth-child(3)",
+      "targets": [
+        ["css=.\\_8dMUn:nth-child(3)", "css:finder"],
+        ["xpath=//div[@id='root']/div/div/div/div/div/div/div/div/div/div/div[2]/div[3]", "xpath:idRelative"],
+        ["xpath=//div[2]/div[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "3a02d903-4192-4bc5-8801-9f145186f892",
+      "comment": "",
+      "command": "click",
+      "target": "css=.\\_8dMUn:nth-child(4)",
+      "targets": [
+        ["css=.\\_8dMUn:nth-child(4)", "css:finder"],
+        ["xpath=//div[@id='root']/div/div/div/div/div/div/div/div/div/div/div[2]/div[4]", "xpath:idRelative"],
+        ["xpath=//div[4]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "667fe6cd-d389-457d-93ef-aeb2b9ea48ac",
+      "comment": "",
+      "command": "click",
+      "target": "css=.\\_8dMUn:nth-child(1)",
+      "targets": [
+        ["css=.\\_8dMUn:nth-child(1)", "css:finder"],
+        ["xpath=//div[@id='root']/div/div/div/div/div/div/div/div/div/div/div[2]/div", "xpath:idRelative"],
+        ["xpath=//body/div/div/div/div/div/div/div/div/div/div/div/div[2]/div", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "82bdefee-9c38-4640-9602-a27101dc674b",
+      "comment": "",
+      "command": "click",
+      "target": "css=*[data-test=\"player-next\"]",
+      "targets": [
+        ["css=*[data-test=\"player-next\"]", "css:data-attr"],
+        ["css=.\\_1rcV8", "css:finder"],
+        ["xpath=//div[@id='session/PlayerFooter']/div/div/button", "xpath:idRelative"],
+        ["xpath=//button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "07a65f5e-ea79-490c-9f37-2193e956a42e",
+      "comment": "",
+      "command": "click",
+      "target": "css=*[data-test=\"player-next\"]",
+      "targets": [
+        ["css=*[data-test=\"player-next\"]", "css:data-attr"],
+        ["css=.\\_1rcV8", "css:finder"],
+        ["xpath=//div[@id='session/PlayerFooter']/div/div[2]/button", "xpath:idRelative"],
+        ["xpath=//div[2]/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "c079adb7-d531-4965-b059-6a0c89f307d4",
+      "comment": "",
+      "command": "click",
+      "target": "css=*[data-test=\"player-next\"]",
+      "targets": [
+        ["css=*[data-test=\"player-next\"]", "css:data-attr"],
+        ["css=.\\_1rcV8", "css:finder"],
+        ["xpath=//div[@id='session/PlayerFooter']/div/div[2]/button", "xpath:idRelative"],
+        ["xpath=//div[2]/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "783aed79-4362-466e-a49a-6301f48493c2",
+      "comment": "",
+      "command": "click",
+      "target": "https://www.duolingo.com/lesson",
+      "targets": [],
+      "value": ""
+    }]
+  }],
+  "suites": [{
+    "id": "382b0f8d-0c16-49e7-bfea-5ca6f3064550",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": ["026eece5-4160-4ffc-9c9f-1dc50d70edcc"]
+  }],
+  "urls": ["https://www.duolingo.com/"],
+  "plugins": []
+}
